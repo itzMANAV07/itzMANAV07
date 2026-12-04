@@ -1,79 +1,12 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?text=Hey%20Everyone!&animation=fadeIn&type=waving&color=gradient&height=120&fontAlign=50&fontAlignY=35"/>
-</p>
+&lt;picture&gt;
+  &lt;source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/slides-deck?username=itzmanav07&amp;mode=light&amp;v=2026-11-11" /&gt;
+  &lt;img src="https://www.gitskins.com/api/section/slides-deck?username=itzmanav07&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Manav's year on GitHub in slides" /&gt;
+&lt;/picture&gt;
 
-<h1 align="center">Hi, I'm Manav 👋</h1>
-<h3 align="center">Aspiring Developer · Building with Web Technologies</h3>
+&lt;picture&gt;
+  &lt;source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/slides-about?username=itzmanav07&amp;mode=light&amp;v=2026-11-11" /&gt;
+  &lt;img src="https://www.gitskins.com/api/section/slides-about?username=itzmanav07&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="About Manav: CS Student | Python • C • Web Dev | Learning, building &amp;amp;amp; exploring open source" /&gt;
+&lt;/picture&gt;
 
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/manav-476733385/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/itzMANAV07" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="mailto:myself.manav07@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-</p>
-
----
-
-### 🧑‍💻 About Me
-
-- 📍 **Based in** — India
-- 🎓 **Education** — Computer Science & Engineering (2nd Year)
-- 💼 **Status** — Student · Aspiring Developer
-- 🌱 **Currently Learning** — Web Development · DSA
-- 🎯 **2026 Goal** — Ship a portfolio-worthy React project + place in a hackathon top tier
-- ⚡ **Fun Fact** — I turn caffeine and ideas into code
-
----
-
-### 🚀 Tech Stack & Tools
-
-**Languages**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-</p>
-
-**Web**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-</p>
-
-**Tools & Platforms**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=itzmanav07&show_icons=true&locale=en&theme=tokyonight&hide_border=true" alt="itzmanav07 stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=itzmanav07&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app?user=itzmanav07&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-<p align="center">
-  <sub>Thanks for stopping by — always open to connect and build something.</sub>
-</p>
+&lt;a href="https://github.com/itzMANAV07/AstraTwin"&gt;&lt;picture&gt;&lt;source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=0&amp;r=AstraTwin&amp;mode=light&amp;v=2026-11-11" /&gt;&lt;img src="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=0&amp;r=AstraTwin&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="AstraTwin: " /&gt;&lt;/picture&gt;&lt;/a&gt; &lt;a href="https://github.com/itzMANAV07/EchoCore"&gt;&lt;picture&gt;&lt;source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=1&amp;r=EchoCore&amp;mode=light&amp;v=2026-11-11" /&gt;&lt;img src="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=1&amp;r=EchoCore&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="EchoCore: ESP32 smart home hub with AI voice control, live sensor dashboard, WhatsApp alerts, and Groq LLaMA 3 — sense everything, miss nothing." /&gt;&lt;/picture&gt;&lt;/a&gt;
+&lt;a href="https://github.com/itzMANAV07/tourism"&gt;&lt;picture&gt;&lt;source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=2&amp;r=tourism&amp;mode=light&amp;v=2026-11-11" /&gt;&lt;img src="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=2&amp;r=tourism&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="tourism: " /&gt;&lt;/picture&gt;&lt;/a&gt; &lt;a href="https://github.com/itzMANAV07/c-syntax-checker"&gt;&lt;picture&gt;&lt;source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=3&amp;r=c-syntax-checker&amp;mode=light&amp;v=2026-11-11" /&gt;&lt;img src="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=3&amp;r=c-syntax-checker&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="c-syntax-checker: A command-line C syntax checker — a beginner-focused linter that catches  common syntax mistakes before you hit the compiler." /&gt;&lt;/picture&gt;&lt;/a&gt;
