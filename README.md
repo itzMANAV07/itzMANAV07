@@ -3,13 +3,22 @@
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · itzmanav07</sub></p>
 <h1>Manav</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>Aspiring Developer · Building with Web Technologies</h2>
 <p>CS Student | Python • C • Web Dev | Learning, building &amp; exploring open source</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
-<p><a href="https://github.com/itzmanav07">GitHub</a></p>
+<p><a href="https://www.linkedin.com/in/manav-476733385/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/itzMANAV07" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:myself.manav07@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a></p>
 </td>
 <td width="36%" valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/239929343?u=f751d66b35b902d17c181bac702e532d45aa69ab&amp;v=4" width="180" alt="Manav GitHub avatar" />
@@ -20,17 +29,7 @@
 
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/manav-476733385/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/itzMANAV07" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="mailto:myself.manav07@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
+  
 </p>
 
 ---
