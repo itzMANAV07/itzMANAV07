@@ -6,7 +6,6 @@
 <h1>Manav</h1>
 <h2>Aspiring Developer · Building with Web Technologies</h2>
 <p>CS Student | Python • C • Web Dev | Learning, building &amp; exploring open source</p>
-<p><strong>● Building and sharing work in public</strong></p>
 
 <p><a href="https://www.linkedin.com/in/manav-476733385/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
