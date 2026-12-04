@@ -1,12 +1,81 @@
-&lt;picture&gt;
-  &lt;source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/slides-deck?username=itzmanav07&amp;mode=light&amp;v=2026-11-11" /&gt;
-  &lt;img src="https://www.gitskins.com/api/section/slides-deck?username=itzmanav07&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Manav's year on GitHub in slides" /&gt;
-&lt;/picture&gt;
 
-&lt;picture&gt;
-  &lt;source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/slides-about?username=itzmanav07&amp;mode=light&amp;v=2026-11-11" /&gt;
-  &lt;img src="https://www.gitskins.com/api/section/slides-about?username=itzmanav07&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="About Manav: CS Student | Python • C • Web Dev | Learning, building &amp;amp;amp; exploring open source" /&gt;
-&lt;/picture&gt;
+<picture>
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://www.gitskins.com/api/section/slides-deck?username=itzmanav07&amp;mode=light&amp;v=2026-11-11"
+  />
+  <img
+    src="https://www.gitskins.com/api/section/slides-deck?username=itzmanav07&amp;mode=dark&amp;v=2026-11-11"
+    width="100%"
+    alt="Manav's year on GitHub in slides"
+  />
+</picture>
 
-&lt;a href="https://github.com/itzMANAV07/AstraTwin"&gt;&lt;picture&gt;&lt;source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=0&amp;r=AstraTwin&amp;mode=light&amp;v=2026-11-11" /&gt;&lt;img src="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=0&amp;r=AstraTwin&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="AstraTwin: " /&gt;&lt;/picture&gt;&lt;/a&gt; &lt;a href="https://github.com/itzMANAV07/EchoCore"&gt;&lt;picture&gt;&lt;source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=1&amp;r=EchoCore&amp;mode=light&amp;v=2026-11-11" /&gt;&lt;img src="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=1&amp;r=EchoCore&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="EchoCore: ESP32 smart home hub with AI voice control, live sensor dashboard, WhatsApp alerts, and Groq LLaMA 3 — sense everything, miss nothing." /&gt;&lt;/picture&gt;&lt;/a&gt;
-&lt;a href="https://github.com/itzMANAV07/tourism"&gt;&lt;picture&gt;&lt;source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=2&amp;r=tourism&amp;mode=light&amp;v=2026-11-11" /&gt;&lt;img src="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=2&amp;r=tourism&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="tourism: " /&gt;&lt;/picture&gt;&lt;/a&gt; &lt;a href="https://github.com/itzMANAV07/c-syntax-checker"&gt;&lt;picture&gt;&lt;source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=3&amp;r=c-syntax-checker&amp;mode=light&amp;v=2026-11-11" /&gt;&lt;img src="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=3&amp;r=c-syntax-checker&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="c-syntax-checker: A command-line C syntax checker — a beginner-focused linter that catches  common syntax mistakes before you hit the compiler." /&gt;&lt;/picture&gt;&lt;/a&gt;
+<picture>
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://www.gitskins.com/api/section/slides-about?username=itzmanav07&amp;mode=light&amp;v=2026-11-11"
+  />
+  <img
+    src="https://www.gitskins.com/api/section/slides-about?username=itzmanav07&amp;mode=dark&amp;v=2026-11-11"
+    width="100%"
+    alt="About Manav: CS Student | Python • C • Web Dev | Learning, building &amp; exploring open source"
+  />
+</picture>
+
+<br/>
+
+<p align="center">
+  <a href="https://github.com/itzMANAV07/AstraTwin">
+    <picture>
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=0&amp;r=AstraTwin&amp;mode=light&amp;v=2026-11-11"
+      />
+      <img
+        src="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=0&amp;r=AstraTwin&amp;mode=dark&amp;v=2026-11-11"
+        width="49%"
+        alt="AstraTwin project"
+      />
+    </picture>
+  </a>
+  <a href="https://github.com/itzMANAV07/EchoCore">
+    <picture>
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=1&amp;r=EchoCore&amp;mode=light&amp;v=2026-11-11"
+      />
+      <img
+        src="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=1&amp;r=EchoCore&amp;mode=dark&amp;v=2026-11-11"
+        width="49%"
+        alt="EchoCore: ESP32 smart home hub with AI voice control, live sensor dashboard, WhatsApp alerts and Groq LLaMA 3"
+      />
+    </picture>
+  </a>
+  <a href="https://github.com/itzMANAV07/tourism">
+    <picture>
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=2&amp;r=tourism&amp;mode=light&amp;v=2026-11-11"
+      />
+      <img
+        src="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=2&amp;r=tourism&amp;mode=dark&amp;v=2026-11-11"
+        width="49%"
+        alt="Tourism project"
+      />
+    </picture>
+  </a>
+  <a href="https://github.com/itzMANAV07/c-syntax-checker">
+    <picture>
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=3&amp;r=c-syntax-checker&amp;mode=light&amp;v=2026-11-11"
+      />
+      <img
+        src="https://www.gitskins.com/api/section/slides-card?username=itzmanav07&amp;i=3&amp;r=c-syntax-checker&amp;mode=dark&amp;v=2026-11-11"
+        width="49%"
+        alt="C Syntax Checker: Beginner-friendly command-line C syntax checker"
+      />
+    </picture>
+  </a>
+</p>
