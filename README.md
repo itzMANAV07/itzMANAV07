@@ -1,9 +1,22 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?text=Hey%20Everyone!&animation=fadeIn&type=waving&color=gradient&height=120&fontAlign=50&fontAlignY=35"/>
-</p>
+<div align="center">
 
-<h1 align="center">Hi, I'm Manav 👋</h1>
-<h3 align="center">Aspiring Developer · Building with Web Technologies</h3>
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · itzmanav07</sub></p>
+<h1>Manav</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>CS Student | Python • C • Web Dev | Learning, building &amp; exploring open source</p>
+<p><strong>● Building and sharing work in public</strong></p>
+
+<p><a href="https://github.com/itzmanav07">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/239929343?u=f751d66b35b902d17c181bac702e532d45aa69ab&amp;v=4" width="180" alt="Manav GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
 
 <p align="center">
