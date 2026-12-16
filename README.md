@@ -14,9 +14,8 @@
 ### 🧑‍💻 About Me
 
 - 🎓 **Education:** Computer Science & Engineering (2nd Year)
-- 💼 **Status:** Student · Aspiring Developer
 - 🌱 **Currently Learning:** Web Development · DSA
-- 🎯 **2026 Goal:** Ship a portfolio-worthy React project + place in a hackathon top tier
+- 🎯 **2027 Goal:** Ship a portfolio-worthy React project + place in a hackathon top tier
 - ⚡ **Fun Fact:** I turn caffeine and ideas into code
 
 ---
