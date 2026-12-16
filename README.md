@@ -2,10 +2,15 @@
   <a href="https://github.com/itzMANAV07"><img src="./profile-card.svg" alt="Manav - GitHub profile card" width="700" /></a>
 </p>
 
+<h1 align="center">Manav</h1>
+<h3 align="center">Aspiring Developer · Building with Web Technologies</h3>
+
+<p align="center">CS Student | Python • C • Java • Web Dev | Learning, building &amp; exploring open source</p>
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/manav-476733385/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/itzMANAV07"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:myself.manav07@gmail.com"><img src="https://img.shields.io/badge/Gmail-161B22?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/manav-476733385/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://github.com/itzMANAV07"><img src="https://img.shields.io/badge/GitHub-30363D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:myself.manav07@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
 ---
@@ -25,15 +30,32 @@
 
 **Languages**
 
-<p><img src="https://skillicons.dev/icons?i=c,cpp,python,java,js&theme=dark" alt="Languages" /></p>
+<table>
+  <tr>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=c&theme=dark" width="48" alt="C" /><br /><sub><b>C</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="48" alt="Java" /><br /><sub><b>Java</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" alt="Python" /><br /><sub><b>Python</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" alt="JavaScript" /><br /><sub><b>JavaScript</b></sub></td>
+  </tr>
+</table>
 
 **Web**
 
-<p><img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="Web" /></p>
+<table>
+  <tr>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" alt="HTML" /><br /><sub><b>HTML</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" alt="CSS" /><br /><sub><b>CSS</b></sub></td>
+  </tr>
+</table>
 
 **Tools & Platforms**
 
-<p><img src="https://skillicons.dev/icons?i=git,vscode&theme=dark" alt="Tools & Platforms" /></p>
+<table>
+  <tr>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" alt="Git" /><br /><sub><b>Git</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" alt="VS Code" /><br /><sub><b>VS Code</b></sub></td>
+  </tr>
+</table>
 
 ---
 
