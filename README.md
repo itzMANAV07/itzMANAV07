@@ -13,7 +13,6 @@
 
 ### 🧑‍💻 About Me
 
-- 📍 **Based in:** India
 - 🎓 **Education:** Computer Science & Engineering (2nd Year)
 - 💼 **Status:** Student · Aspiring Developer
 - 🌱 **Currently Learning:** Web Development · DSA
