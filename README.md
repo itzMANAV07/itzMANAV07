@@ -2,11 +2,6 @@
   <a href="https://github.com/itzMANAV07"><img src="./profile-card.svg" alt="Manav - GitHub profile card" width="700" /></a>
 </p>
 
-<h1 align="center">Manav</h1>
-<h3 align="center">Aspiring Developer · Building with Web Technologies</h3>
-
-<p align="center">CS Student | Python • C • Web Dev | Learning, building &amp; exploring open source</p>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/manav-476733385/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/itzMANAV07"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
