@@ -1,5 +1,5 @@
 <p align="center">
-
+  <a href="https://github.com/itzMANAV07"><img src="./profile-card.svg" alt="Manav - GitHub profile card" width="700" /></a>
 </p>
 
 
