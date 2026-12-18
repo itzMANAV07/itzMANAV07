@@ -65,4 +65,5 @@
 
 ---
 
-<p align="center"><sub>Thanks for stopping by. Always open to connect and build something.</sub></p>
+<p align="center"><sub>Thanks for stopping by. 
+  Always open to connect and build something.</sub></p>
