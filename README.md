@@ -56,7 +56,6 @@
 
 <p align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=itzmanav07&show_icons=true&locale=en&theme=github_dark&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=itzmanav07&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
